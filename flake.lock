@@ -365,11 +365,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1796144465,
-        "narHash": "sha256-+6Ox2II8xsxBLgtvJ2i7Ho+6wB1tISVt3MfhS0BmlEA=",
+        "lastModified": 1792446739,
+        "narHash": "sha256-eINUtQW48bf9G3EYprthHMll8VDKxaXQP52TZFuwMmE=",
         "owner": "serokell",
         "repo": "deploy-rs",
-        "rev": "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3",
+        "rev": "1cec0527bd09074bbee6d4461900ce5d58267217",
         "type": "github"
       },
       "original": {
@@ -833,11 +833,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796154007,
-        "narHash": "sha256-mmkHl4Mj3m/v5XKYKpWFj8q+d+YyNrmppZvDuG1sLiM=",
+        "lastModified": 1795762033,
+        "narHash": "sha256-gcF7AxTadiDJA06P8TAlT2NXss6FrYmqTRQltmgTY8A=",
         "ref": "refs/heads/master",
-        "rev": "38ff051db109fa76cf144b97a9f9df9650c25719",
-        "revCount": 536,
+        "rev": "04085c6c96bcb37f47ea5c8f229ef59ad2f38284",
+        "revCount": 529,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/fudo-entities"
       },
@@ -962,11 +962,11 @@
         "wallfly": "wallfly"
       },
       "locked": {
-        "lastModified": 1796154057,
-        "narHash": "sha256-TVRzeM1Sh4nvK1imUEuJjUY1+WsFbSZoIDuTqDo+eQE=",
+        "lastModified": 1795805682,
+        "narHash": "sha256-8kZC/eKFBFXkgy4DiMfGJjTch/SyFv0vLcNfF6FouvQ=",
         "ref": "26.05-aegis",
-        "rev": "2e47e6e8e804721c92b3d771babe1283ce448ce0",
-        "revCount": 2245,
+        "rev": "26d434ca076d0b6c6e9295ebe4a9283b5768edfe",
+        "revCount": 2221,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/nixos-config.git"
       },
@@ -1934,11 +1934,11 @@
     },
     "nixpkgs_15": {
       "locked": {
-        "lastModified": 1795963614,
-        "narHash": "sha256-IZIoFLlkJAW0aMWocIJ99SocfGk1WFrUiDZCH1UdUe0=",
-        "rev": "9aa1957a97793db1ac0df0b9f6a9d1da286a24f9",
+        "lastModified": 1795370043,
+        "narHash": "sha256-RThZ6/XvhVczW74iClJaGo9+fXjvfm5mvvzTy6hrcYU=",
+        "rev": "0dc498bfe49baeb18b0f9891e800b53bb2603193",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15439.9aa1957a9779/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15079.0dc498bfe49b/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
