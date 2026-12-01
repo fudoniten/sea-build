@@ -833,11 +833,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796024238,
-        "narHash": "sha256-aIdBvjkj8vQbST26TUaHuEc6gwSR7we1Vb51+/iZiRo=",
+        "lastModified": 1796154007,
+        "narHash": "sha256-mmkHl4Mj3m/v5XKYKpWFj8q+d+YyNrmppZvDuG1sLiM=",
         "ref": "refs/heads/master",
-        "rev": "a52cf7462d405507ce2f468c4c37e4e84c9eb306",
-        "revCount": 534,
+        "rev": "38ff051db109fa76cf144b97a9f9df9650c25719",
+        "revCount": 536,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/fudo-entities"
       },
@@ -962,11 +962,11 @@
         "wallfly": "wallfly"
       },
       "locked": {
-        "lastModified": 1796149990,
-        "narHash": "sha256-zOhytHoOo3gCCBqbxCaeWSqMbhEt6WWaF4HCDvO4dxY=",
+        "lastModified": 1796154057,
+        "narHash": "sha256-TVRzeM1Sh4nvK1imUEuJjUY1+WsFbSZoIDuTqDo+eQE=",
         "ref": "26.05-aegis",
-        "rev": "09c819638c5f7d7c9cc67fdbc126f4ab64666d2b",
-        "revCount": 2237,
+        "rev": "2e47e6e8e804721c92b3d771babe1283ce448ce0",
+        "revCount": 2245,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/nixos-config.git"
       },
