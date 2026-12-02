@@ -24,11 +24,11 @@
     "aegis-secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1796230203,
-        "narHash": "sha256-13eDYhX6K58SSvUu+21jarS99BQ3M/ivaHSI5oUjVco=",
+        "lastModified": 1796245041,
+        "narHash": "sha256-U04CW8boFAeccG4Mjt/w+Ohe192n3Kgw02Gt5xcXVGE=",
         "owner": "fudoniten",
         "repo": "aegis-secrets",
-        "rev": "030803d563a482746a0d0d9b043326b28d0f6118",
+        "rev": "3af919bb7d67003a295fbac221808218c838f52e",
         "type": "github"
       },
       "original": {
@@ -962,11 +962,11 @@
         "wallfly": "wallfly"
       },
       "locked": {
-        "lastModified": 1796241698,
-        "narHash": "sha256-WoIPUmkyphU2J5kBgqp+M5oXzp8wV2uFoC0Tzf4jVkE=",
+        "lastModified": 1796245096,
+        "narHash": "sha256-p2J5VzzmxkEoJuIJsYfaSX8pyXdhHpy6bZkccmq2+JE=",
         "ref": "26.05-aegis",
-        "rev": "451387d432e1d42dbdd808c42ec9d14940852cde",
-        "revCount": 2264,
+        "rev": "4fd4ef7b2db15a86f773fe152fb0cec893682d8b",
+        "revCount": 2267,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/nixos-config.git"
       },
