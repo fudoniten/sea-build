@@ -365,11 +365,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1792446739,
-        "narHash": "sha256-eINUtQW48bf9G3EYprthHMll8VDKxaXQP52TZFuwMmE=",
+        "lastModified": 1796144465,
+        "narHash": "sha256-+6Ox2II8xsxBLgtvJ2i7Ho+6wB1tISVt3MfhS0BmlEA=",
         "owner": "serokell",
         "repo": "deploy-rs",
-        "rev": "1cec0527bd09074bbee6d4461900ce5d58267217",
+        "rev": "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3",
         "type": "github"
       },
       "original": {
@@ -962,11 +962,11 @@
         "wallfly": "wallfly"
       },
       "locked": {
-        "lastModified": 1796182363,
-        "narHash": "sha256-NWzjdfwSywDHUxmwkD+jr5oY/aUcEUdREtshCOiJuVg=",
+        "lastModified": 1796190885,
+        "narHash": "sha256-VfQYY3EWYuqbvZlEQt8MXFKW/9Tyv5bmleCaYGN9+Zc=",
         "ref": "26.05-aegis",
-        "rev": "4dfc9af8556630d66c8b9a29ce48fb6af9041f0c",
-        "revCount": 2250,
+        "rev": "7780a59bbb544ac9f095f87b7e874720cde43d36",
+        "revCount": 2255,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/nixos-config.git"
       },
