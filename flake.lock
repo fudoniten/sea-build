@@ -833,11 +833,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796177454,
-        "narHash": "sha256-wC/S3l/ByyCqt9zV9ZN0Tob3bXd83VJth6dKR/zdG1g=",
+        "lastModified": 1796270169,
+        "narHash": "sha256-RsVQyB7OGfSzh26pFtJFDyg3VysNwVooUciOfpaicTo=",
         "ref": "refs/heads/master",
-        "rev": "7502125850b77d557d5a49abd68a450d398e01ac",
-        "revCount": 538,
+        "rev": "bd1284a961e907991b451ee6d23f636627dde1d9",
+        "revCount": 541,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/fudo-entities"
       },
@@ -962,11 +962,11 @@
         "wallfly": "wallfly"
       },
       "locked": {
-        "lastModified": 1796252849,
-        "narHash": "sha256-amWREZTyX6GND5tkZHOb/f5CesPbu6O0FV0hLNfzFyI=",
+        "lastModified": 1796319585,
+        "narHash": "sha256-JJI2PMYWJmaeZHwyhDWmXcclJfeLEf/VAfKrNdSRVSU=",
         "ref": "26.05-aegis",
-        "rev": "de3187f6fb1021228f653c11c48f68f49a165b5e",
-        "revCount": 2269,
+        "rev": "e8f340e7c7285d7a15c34456b8a733b16c9a943a",
+        "revCount": 2271,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/nixos-config.git"
       },
@@ -1934,11 +1934,11 @@
     },
     "nixpkgs_15": {
       "locked": {
-        "lastModified": 1796098639,
-        "narHash": "sha256-DsBQeSnGpnsa21R1qpsYawMA/PGbRDlV4y7VXYTH5xs=",
-        "rev": "8c5f4a7eea85fbc561588082cbc4da65305f3cda",
+        "lastModified": 1796214477,
+        "narHash": "sha256-ZObsgHd2N7Qsy3bofHrALI6B64LeCo+rVyVls86RaCs=",
+        "rev": "02c2b5b48355961ddce5bb2b7d5dd1a56449ed65",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15522.8c5f4a7eea85/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15577.02c2b5b48355/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
