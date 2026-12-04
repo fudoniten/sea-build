@@ -24,11 +24,11 @@
     "aegis-secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1796245041,
-        "narHash": "sha256-U04CW8boFAeccG4Mjt/w+Ohe192n3Kgw02Gt5xcXVGE=",
+        "lastModified": 1796369275,
+        "narHash": "sha256-yIcvW2SqSODlFqrwkhCM/Mk+GbjgBmagHwNnBNUtH6I=",
         "owner": "fudoniten",
         "repo": "aegis-secrets",
-        "rev": "3af919bb7d67003a295fbac221808218c838f52e",
+        "rev": "aa6a688d13a26c99de8d451881c3189a06373175",
         "type": "github"
       },
       "original": {
@@ -40,11 +40,11 @@
     "aegis-tools-system": {
       "flake": false,
       "locked": {
-        "lastModified": 1795495087,
-        "narHash": "sha256-o8LMXM3h6wJellw4nXq/V1vhREJzNiHufnKD0BT5OUg=",
+        "lastModified": 1796285668,
+        "narHash": "sha256-PoYxqSGVPEa1svrKHwxIKJsXnYefUwm6EwROB+371lA=",
         "owner": "fudoniten",
         "repo": "aegis-tools-system",
-        "rev": "09baf280e535198134adc1cac52219b68225f603",
+        "rev": "9f63aa2ba0617203e09142c3b940553290a6082e",
         "type": "github"
       },
       "original": {
@@ -481,11 +481,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796225253,
-        "narHash": "sha256-tc+8x7zRb+FsdXtrMsxxzPWIT1r/UCZINW+Rh/STkIQ=",
+        "lastModified": 1796322270,
+        "narHash": "sha256-yeHF5IOZWPQDA3udI868Q9ZMEIVECG+ucalkL4AIu8s=",
         "owner": "nix-community",
         "repo": "emacs-overlay",
-        "rev": "2568b95f46c243b2ffb6cd48c8f5f70284d02b6b",
+        "rev": "3854f8a145d6702c55cafabd4845701149a8f6f0",
         "type": "github"
       },
       "original": {
@@ -962,11 +962,11 @@
         "wallfly": "wallfly"
       },
       "locked": {
-        "lastModified": 1796365295,
-        "narHash": "sha256-oSaZFuxypNqbqoBnByBMXi793qNLKIJ2MvbgjmYUR94=",
+        "lastModified": 1796369479,
+        "narHash": "sha256-tvAoWBmIEGn8xDVR3QjPh8csvraAHzUgPi9zUH5rDXU=",
         "ref": "26.05-aegis",
-        "rev": "ad9a80a6af6149c0943e70ffceefc852a55c9f57",
-        "revCount": 2280,
+        "rev": "a02eae7d6a3039e28e35c61e2432ef26f916c075",
+        "revCount": 2284,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/nixos-config.git"
       },
