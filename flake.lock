@@ -365,11 +365,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1796144465,
-        "narHash": "sha256-+6Ox2II8xsxBLgtvJ2i7Ho+6wB1tISVt3MfhS0BmlEA=",
+        "lastModified": 1796424812,
+        "narHash": "sha256-ea7wYJkqFgqdr4+mw1XCdykljxRPCiLioTpwLPr5jXg=",
         "owner": "serokell",
         "repo": "deploy-rs",
-        "rev": "dcc5dde3edaccd5accc6d1e99f1cccd8718fffc3",
+        "rev": "34e1c5895f8bfd00e2dfb12548c0041407dce717",
         "type": "github"
       },
       "original": {
@@ -944,13 +944,11 @@
         "fudo-pkgs": "fudo-pkgs",
         "home-assistant-container": "home-assistant-container",
         "home-manager-config": "home-manager-config",
-        "immich-ml-container": "immich-ml-container",
         "kubernetes-cluster": "kubernetes-cluster",
         "kwickchat": "kwickchat",
         "mail-server": "mail-server",
         "mastodon-container": "mastodon-container",
         "matrix-module": "matrix-module",
-        "nextcloud-container": "nextcloud-container",
         "nexus": "nexus",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": [
@@ -962,11 +960,11 @@
         "wallfly": "wallfly"
       },
       "locked": {
-        "lastModified": 1796369479,
-        "narHash": "sha256-tvAoWBmIEGn8xDVR3QjPh8csvraAHzUgPi9zUH5rDXU=",
+        "lastModified": 1796495845,
+        "narHash": "sha256-QqAMhiR1BzWJu6hY5gvlAEhhH0ZjahQzqzxC3dnJ59s=",
         "ref": "26.05-aegis",
-        "rev": "a02eae7d6a3039e28e35c61e2432ef26f916c075",
-        "revCount": 2284,
+        "rev": "253e14fe57d07c9e7217675991e08c46831c21bc",
+        "revCount": 2290,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/nixos-config.git"
       },
@@ -1427,31 +1425,6 @@
         "type": "github"
       }
     },
-    "immich-ml-container": {
-      "inputs": {
-        "arion": [
-          "fudo-nixos",
-          "arion"
-        ],
-        "nixpkgs": [
-          "fudo-nixos",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1716591882,
-        "narHash": "sha256-HlyVNeeuECRwhS2FKcdEY7abyUDSc/b34DIerUj1ldA=",
-        "owner": "fudoniten",
-        "repo": "immich-ml-container",
-        "rev": "d57f586fc918255dbaa0e12d36039b7fbde9ecfb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "fudoniten",
-        "repo": "immich-ml-container",
-        "type": "github"
-      }
-    },
     "kubernetes-cluster": {
       "inputs": {
         "nixpkgs": [
@@ -1562,31 +1535,6 @@
       "original": {
         "owner": "fudoniten",
         "repo": "matrix-module",
-        "type": "github"
-      }
-    },
-    "nextcloud-container": {
-      "inputs": {
-        "arion": [
-          "fudo-nixos",
-          "arion"
-        ],
-        "nixpkgs": [
-          "fudo-nixos",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1707412342,
-        "narHash": "sha256-/TSNDXfFJ2veoYLbqnnXWcG/SnVVCodguejuFVJy61g=",
-        "owner": "fudoniten",
-        "repo": "nextcloud-nix-container",
-        "rev": "292536ff36d67ca14acf7238db3aab1226d2bc22",
-        "type": "github"
-      },
-      "original": {
-        "owner": "fudoniten",
-        "repo": "nextcloud-nix-container",
         "type": "github"
       }
     },
@@ -1934,11 +1882,11 @@
     },
     "nixpkgs_15": {
       "locked": {
-        "lastModified": 1796214477,
-        "narHash": "sha256-ZObsgHd2N7Qsy3bofHrALI6B64LeCo+rVyVls86RaCs=",
-        "rev": "02c2b5b48355961ddce5bb2b7d5dd1a56449ed65",
+        "lastModified": 1796369363,
+        "narHash": "sha256-10bsaG2BIFKfhFlMGsv6dEnUpA7qUwlQk8UFsfd3nh8=",
+        "rev": "64ac961a07ffd23b52f06ae9f6e6fc84dad7906e",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15577.02c2b5b48355/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15642.64ac961a07ff/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
