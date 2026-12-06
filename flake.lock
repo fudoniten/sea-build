@@ -960,11 +960,11 @@
         "wallfly": "wallfly"
       },
       "locked": {
-        "lastModified": 1796509113,
-        "narHash": "sha256-uIzqONYfHEOkQd7J6oesjVlZpId0DQ1xkRXr71noE5g=",
+        "lastModified": 1796517095,
+        "narHash": "sha256-Z6eLxfwpDnHlj0Mht2jWOHAQXdL04zGqOIhGq7QoD7Y=",
         "ref": "26.05-aegis",
-        "rev": "cd43866562723ca274b617ec58e119a05c98bdc4",
-        "revCount": 2291,
+        "rev": "bb6871dd4fe4ac9d675d88d3119952b121ae55be",
+        "revCount": 2293,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/nixos-config.git"
       },
