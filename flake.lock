@@ -833,11 +833,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796270169,
-        "narHash": "sha256-RsVQyB7OGfSzh26pFtJFDyg3VysNwVooUciOfpaicTo=",
+        "lastModified": 1796572529,
+        "narHash": "sha256-OCw+4WFEs4eKMD6L86SVQd47nkesLGqWTmI+yCoStks=",
         "ref": "refs/heads/master",
-        "rev": "bd1284a961e907991b451ee6d23f636627dde1d9",
-        "revCount": 541,
+        "rev": "7aa5c5be9e08a9c3e266c5caf7a2af5f65ad1c7b",
+        "revCount": 543,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/fudo-entities"
       },
@@ -1882,11 +1882,11 @@
     },
     "nixpkgs_15": {
       "locked": {
-        "lastModified": 1796369363,
-        "narHash": "sha256-10bsaG2BIFKfhFlMGsv6dEnUpA7qUwlQk8UFsfd3nh8=",
-        "rev": "64ac961a07ffd23b52f06ae9f6e6fc84dad7906e",
+        "lastModified": 1796497007,
+        "narHash": "sha256-TrIgIRbebWgLXtGxWebQQ3+/421M7x6bwvyOfuLiz8o=",
+        "rev": "3c1b4aef12b6d7161428c0a4caf721a9ebc69277",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15642.64ac961a07ff/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.05/nixos-26.05.15675.3c1b4aef12b6/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
