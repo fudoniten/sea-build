@@ -960,11 +960,11 @@
         "wallfly": "wallfly"
       },
       "locked": {
-        "lastModified": 1797005733,
-        "narHash": "sha256-gyJunTRbaiK++g98Qt6RCn85/4v2pRali4DwBoYpBZQ=",
+        "lastModified": 1797144414,
+        "narHash": "sha256-xVxZ//AcZad5KsuJmXmadl5PVNqGBlUjwQTuRMPgMjA=",
         "ref": "26.05-aegis",
-        "rev": "c786de155a68ced211cc70f641435f79e10f898b",
-        "revCount": 2350,
+        "rev": "9d81a8aa9e304429d9afa7b6bbdd61a31fec53d0",
+        "revCount": 2351,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/nixos-config.git"
       },
@@ -1333,11 +1333,11 @@
         "utils": "utils_7"
       },
       "locked": {
-        "lastModified": 1792442382,
-        "narHash": "sha256-Gtw+nQ5f8nZiYtQkbn4gB5JTy3sAmTqKTlv7cvqrHmk=",
+        "lastModified": 1797144354,
+        "narHash": "sha256-QOHUU5lLoo2hoZyjUkugOJW1gNmv2JuXSX4f87EDjOM=",
         "ref": "refs/heads/master",
-        "rev": "5d144c37fa587db8d541720fffb656b2160e03b7",
-        "revCount": 230,
+        "rev": "cea41f27f117bb8833d558e99f57dba849be426b",
+        "revCount": 232,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/home-assistant-container"
       },
@@ -2570,11 +2570,11 @@
     },
     "systems_7": {
       "locked": {
-        "lastModified": 1681028828,
-        "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
         "owner": "nix-systems",
         "repo": "default",
-        "rev": "da67096a3b9bf56a91d16901293e51ba5b49a27e",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
         "type": "github"
       },
       "original": {
@@ -3014,11 +3014,11 @@
         "systems": "systems_7"
       },
       "locked": {
-        "lastModified": 1791914995,
-        "narHash": "sha256-Zf/xfQEAasnwnmEfHqW/4hjDE/s44yn2hD4RuVIZRjA=",
+        "lastModified": 1794427683,
+        "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
         "owner": "numtide",
         "repo": "flake-utils",
-        "rev": "b7a79d3fea1e214f6d668d521cecec0c01e26544",
+        "rev": "cd489559845d81f673a12885576016c65cbe9363",
         "type": "github"
       },
       "original": {
