@@ -481,11 +481,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796909962,
-        "narHash": "sha256-TyZRKbDFSkMS9XRPAUH1vU+3h1p0NPwQdmJmhNiynVk=",
+        "lastModified": 1797711270,
+        "narHash": "sha256-xD6cdudoaX53yrIYgbgSTBwBDV7WqZiXShNsD+SB84w=",
         "owner": "nix-community",
         "repo": "emacs-overlay",
-        "rev": "64091f237e75e28108af90c4c06010c75dc743df",
+        "rev": "dbd280c1f639d39238d3c106952f1ba098c0f133",
         "type": "github"
       },
       "original": {
@@ -959,11 +959,11 @@
         "wallfly": "wallfly"
       },
       "locked": {
-        "lastModified": 1797718254,
-        "narHash": "sha256-2qhnlN5plPvHMhfHQZchvVjp+oBWit2baLUK8kmwTrM=",
+        "lastModified": 1797719016,
+        "narHash": "sha256-SgpJHrjJxI4fkB7VO3yNqD57ArHGWPC/N3EOV7cx24A=",
         "ref": "26.05-aegis",
-        "rev": "fcc021f5fc07f37e9ebbac69787afc88002369d8",
-        "revCount": 2382,
+        "rev": "c44510975134d646a2d7ef9c59871e17231b8705",
+        "revCount": 2385,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/nixos-config.git"
       },
@@ -983,11 +983,11 @@
         "utils": "utils_6"
       },
       "locked": {
-        "lastModified": 1795321285,
-        "narHash": "sha256-pigctC5RynhnbU/wN7d+W//blxXlrHaMdFjInc1Y9lU=",
+        "lastModified": 1797170333,
+        "narHash": "sha256-5Q7MsWqAwAfTcOpJMAIDo3MoI1GbMNTm1N8i8OnQqrw=",
         "owner": "fudoniten",
         "repo": "fudo-nix-pkgs",
-        "rev": "33644b4244e83b42ee58c7c8f63a131e9511ffb9",
+        "rev": "3138c650b611bfc303e1986f516278ef43e73ba6",
         "type": "github"
       },
       "original": {
@@ -1475,11 +1475,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797230135,
-        "narHash": "sha256-E5/1K3aNVd9Ql8ZqZbkUsRpGcYe18+PmIN3nBxjQt5g=",
+        "lastModified": 1797718617,
+        "narHash": "sha256-kgAqomPCU5qWvKHYaJDrqc+kIR1dgMbiRxuquaZC79Q=",
         "owner": "fudoniten",
         "repo": "nix-mail-server",
-        "rev": "9b737e3916f9a7be6875812f87ca7543d5915e83",
+        "rev": "4e714d9d409fedb5f5db8cc06e058d5b97881241",
         "type": "github"
       },
       "original": {
@@ -1709,11 +1709,11 @@
         "nixpkgs": "nixpkgs_15"
       },
       "locked": {
-        "lastModified": 1796906369,
-        "narHash": "sha256-vEeIESsXzY8A7cbv5ZdZ47ManqEcfrxcX6qUUvoxqQU=",
+        "lastModified": 1797081500,
+        "narHash": "sha256-9IrIkP24q8lL2Qz/8d5hYRzlhDS9XdkPXGpvbwTc368=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "0837393fc236f9decb96b58db40e637cef852410",
+        "rev": "30df15cf202a5afb53eb10139ae6b8dc7ab2c920",
         "type": "github"
       },
       "original": {
@@ -1791,11 +1791,11 @@
     },
     "nixpkgsUnstable_2": {
       "locked": {
-        "lastModified": 1796541329,
-        "narHash": "sha256-JrxHJS0a3/yfWFvNxtZHtzHxy4xkAbDoJtRHNwe8sEE=",
-        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+        "lastModified": 1797460341,
+        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1137158.f13cc2263db2/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
