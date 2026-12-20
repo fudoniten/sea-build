@@ -2,7 +2,7 @@
   description = "Deployment using deploy-rs";
 
   inputs = {
-    nixpkgs.url = "nixpkgs/nixos-26.05";
+    nixpkgs.url = "nixpkgs/nixos-26.11";
 
     deploy-rs = {
       url = "github:serokell/deploy-rs";
@@ -13,7 +13,7 @@
 
     fudo-nixos = {
       url =
-        "git+ssh://git@github.com/fudoniten/nixos-config.git?ref=26.05-aegis";
+        "git+ssh://git@github.com/fudoniten/nixos-config.git?ref=26.11";
       inputs = {
         fudo-entities.follows = "fudo-entities";
         nixpkgs.follows = "nixpkgs";
