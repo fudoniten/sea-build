@@ -481,11 +481,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797711270,
-        "narHash": "sha256-xD6cdudoaX53yrIYgbgSTBwBDV7WqZiXShNsD+SB84w=",
+        "lastModified": 1797778531,
+        "narHash": "sha256-yq8v2c9wRSTZ5n0o65hN0L97ijcpKD84PKHCyuAfd24=",
         "owner": "nix-community",
         "repo": "emacs-overlay",
-        "rev": "dbd280c1f639d39238d3c106952f1ba098c0f133",
+        "rev": "7dc114a9072a6e5aef112f547da873d54f1f6636",
         "type": "github"
       },
       "original": {
@@ -959,11 +959,11 @@
         "wallfly": "wallfly"
       },
       "locked": {
-        "lastModified": 1797784518,
-        "narHash": "sha256-rTv/3zn5HF366dVarfp/H94sAjXPh+ydWex7eAKLEig=",
+        "lastModified": 1797866413,
+        "narHash": "sha256-UYX/25ElCTkWTx8AgY0B+UtmiJx+atms/onDo3Fljb4=",
         "ref": "26.05-aegis",
-        "rev": "ac17c33f6fb6e8632bcae30965bed19dc44824a2",
-        "revCount": 2394,
+        "rev": "4539f0f75a50f4f693ba602eeda92c43236958d9",
+        "revCount": 2404,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/nixos-config.git"
       },
@@ -1384,11 +1384,11 @@
         "zen-browser": "zen-browser"
       },
       "locked": {
-        "lastModified": 1797737466,
-        "narHash": "sha256-KlL1PH0rILdoXIMeowOrPufTM8TRal0BAG9BMng6WBU=",
+        "lastModified": 1797739186,
+        "narHash": "sha256-1fsR0NOtBLn+Z9JZkXL8NUYvRGzxDZ3ie0cR/tn+3ak=",
         "owner": "fudoniten",
         "repo": "fudo-nix-home",
-        "rev": "628f8db80417617f0700fa8c6eb83734ac709421",
+        "rev": "41200b8e47f23c966a5cbf8a0b4d09bbf3a18299",
         "type": "github"
       },
       "original": {
@@ -1561,11 +1561,11 @@
     "niten-doom-config": {
       "flake": false,
       "locked": {
-        "lastModified": 1794900901,
-        "narHash": "sha256-POCo00tx7Dam0hx8vN7iafdC8DeE7aJl6krqEgiIXU0=",
+        "lastModified": 1797738615,
+        "narHash": "sha256-IgFGdfJ+NmLPRs5k9uMsUUoIOP5yKJp2qFFnN+R5ZS8=",
         "owner": "fudoniten",
         "repo": "doom-emacs-config",
-        "rev": "77fde9a69a4ec77d0ef6d153d76f37efb37ff781",
+        "rev": "f09ad4013271ea1180e20f601360009a88f293c3",
         "type": "github"
       },
       "original": {
