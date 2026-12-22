@@ -889,11 +889,11 @@
         "wallfly": "wallfly"
       },
       "locked": {
-        "lastModified": 1797798775,
-        "narHash": "sha256-b/9njQf4XicMDXdvzRaaeZ2ENkRRh3XyAZXYYrwpqjw=",
+        "lastModified": 1797868200,
+        "narHash": "sha256-aKgHrFIXNjg7hvF3VycPJKKMUgkNLwigPJL6DWSfRGI=",
         "ref": "26.11",
-        "rev": "ecf2ac25774663b4305e4579bdf2baf59146dca7",
-        "revCount": 2396,
+        "rev": "ec4b8a67d291cd60661ec4142bec0f90ba6f7354",
+        "revCount": 2413,
         "type": "git",
         "url": "ssh://git@github.com/fudoniten/nixos-config.git"
       },
@@ -1740,11 +1740,11 @@
     },
     "nixpkgs_12": {
       "locked": {
-        "lastModified": 1797719385,
-        "narHash": "sha256-OOOkS9mSubA41I+7frMerCJFGCvuxqoJ3x1J+IakMqg=",
-        "rev": "278fc0985ac9e8660f513971a9192699f0b63dd1",
+        "lastModified": 1797808816,
+        "narHash": "sha256-KIei5/P2qnEPGGAy4bjNXmIv9kI39Ew7CAYHNIibMdo=",
+        "rev": "1fbe61b5b2777efca71359c92e61e1a638760997",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.3145.278fc0985ac9/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.3221.1fbe61b5b277/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
