@@ -338,6 +338,20 @@
           });
         }) nodeEntities;
 
+      # Each deployable host's address on the `fudo` Nebula overlay, for the
+      # deploy app's opt-in `--nebula` flag. Taken from the network
+      # description Aegis publishes (what the certificates actually carry)
+      # rather than from DNS, so using it needs no name resolution. Never the
+      # default: deploying has to work before the mesh does.
+      nebulaAddresses = let
+        file =
+          "${fudo-nixos.inputs.aegis-secrets}/deploy/nebula/fudo/network.json";
+        hosts = if builtins.pathExists file then
+          (builtins.fromJSON (builtins.readFile file)).hosts
+        else
+          { };
+      in intersectAttrs allNodes (mapAttrs (_: host: host.address) hosts);
+
       domains = fudo-entities.entities.domains;
       sites = fudo-entities.entities.sites;
 
@@ -365,6 +379,48 @@
                   exit 2
                   ;;
               esac
+
+              # `--nebula`: reach the host on its Nebula address instead of
+              # its real one, for a host whose address moved or one behind a
+              # NAT from here. It becomes deploy-rs's `--hostname`, which
+              # overrides every node in the run, so it is refused for anything
+              # but a single host. Only flags before a `--` are ours; what
+              # follows goes to nix.
+              nebula=0
+              hostname_given=0
+              args=()
+              while [ $# -gt 0 ]; do
+                case "$1" in
+                  --) args+=("$@"); break ;;
+                  --nebula) nebula=1 ;;
+                  --hostname|--hostname=*) hostname_given=1; args+=("$1") ;;
+                  *) args+=("$1") ;;
+                esac
+                shift
+              done
+              set -- "''${args[@]}"
+
+              if [ "$nebula" -eq 1 ]; then
+                if [ "$hostname_given" -eq 1 ]; then
+                  echo "deploy: --nebula and --hostname both set the address; pick one" >&2
+                  exit 2
+                fi
+                node="''${host%%.*}"
+                case "$node" in
+                  ${
+                    concatStringsSep "\n    "
+                    (mapAttrsToList (name: address: "${name}) address=${address} ;;")
+                      nebulaAddresses)
+                  }
+                  *)
+                    echo "deploy: --nebula needs a single host on the fudo Nebula network; '$node' is not one" >&2
+                    exit 2
+                    ;;
+                esac
+                echo "deploy: reaching $node on its Nebula address $address" >&2
+                set -- --hostname "$address" "$@"
+              fi
+
               exec ${deploy-rs-bin} ".#$host" "$@"
             '');
             meta = {
@@ -372,7 +428,10 @@
               longDescription = ''
                 Invokes deploy-rs against `.#<hostname>`, forwarding any remaining
                 arguments. Useful flags include `-s`/`--skip-checks` and `--boot`
-                (defer activation until the next reboot).
+                (defer activation until the next reboot). `--nebula` connects to
+                the host's address on the fudo Nebula network instead of its real
+                one (single hosts only), for a host whose address moved or one
+                behind a NAT from where you are deploying.
               '';
             };
           };
